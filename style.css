@@ -1,0 +1,15 @@
+body{font:18px/1.6 system-ui,sans-serif;margin:0;color:#17212b}main,header,footer{max-width:56rem;margin:auto;padding:1rem}input,button{font:inherit;padding:.6rem;max-width:100%;box-sizing:border-box}button{cursor:pointer}img{max-width:100%;height:auto}.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,240px),1fr));gap:1rem}.card{padding:1rem;background:#f4f4f4}:focus-visible{outline:3px solid #154c79;outline-offset:3px}
+/* --- portfolio styling --- */
+body{background:#fff}
+header{padding-top:2.5rem}
+h1{font-size:clamp(1.9rem,6vw,2.8rem);line-height:1.15;margin:0}
+.tagline{margin:.3rem 0 0;color:#3d4b59}
+.links{margin:.5rem 0 0;display:flex;gap:1.2rem;flex-wrap:wrap}
+a{color:#154c79}
+h2{font-size:1.4rem;margin:0 0 .5rem;padding-bottom:.3rem;border-bottom:2px solid #154c79}
+section{margin-bottom:1.5rem}
+p{max-width:65ch;overflow-wrap:anywhere}
+.card{border-left:4px solid #154c79;border-radius:4px}
+.card h3{margin:0 0 .3rem}
+.card p{margin:0 0 .5rem}
+.card .tags{margin:0;font-size:.9rem;color:#3d4b59}
